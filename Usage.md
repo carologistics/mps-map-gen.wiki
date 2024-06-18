@@ -42,7 +42,7 @@ ros2 launch mps_map_gen mps_map_gen.launch.py
   - recv_port_public: public send port of the refbox
   - team_name: name of the team to publish map information to
   - crypto_key: crypto key of the team (used to decrypt information send over team peer)
-  - proto_path: path to the protobuf msg definitions (defaults to the messages provided by [the rcll-protobuf](https://github.com/carologistics/rcll-protobuf) ROS2 helper packages)
+  - proto_path: path to the protobuf msg definitions (defaults to the messages provided by the [rcll-protobuf ROS2 helper packages](https://github.com/carologistics/rcll-protobuf))
 - publish_wait_pos: if true, publish useful waiting positions
 - map_client: name of the map client to connect to
 - field_width: initial field width in meters (may be overridden by information from the refbox)
